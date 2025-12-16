@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="ENARA mark">
+  <defs>
+    <style>
+      .orange { fill:#D3620B; }
+      .ring   { fill:none; stroke:#D3620B; stroke-width:16; stroke-linecap:round; }
+    </style>
+  </defs>
+
+  <!-- ===== Filled shape (triangle + curved base) ===== -->
+  <!-- Apex + left point + arc (curved base) back to right point -->
+  <path class="orange" d="M110 95
+           L76.34 149.00
+           A61.5 61.5 0 0 1 142.72 149.64
+           Z"></path>
+
+  <!-- ===== Ring (two arcs exactly like الصورة: فتحة تحت + فتحة يسار) ===== -->
+  <!-- Big arc: from 238° to 63° (wrap) -->
+  <path class="ring" d="M72.68 37.75
+           A70.48 70.48 0 1 1 142.02 160.32"></path>
+
+  <!-- Small left arc: from 115° to 199° -->
+  <path class="ring" d="M80.24 161.40
+           A70.48 70.48 0 0 1 43.39 74.58"></path>
+</svg>
