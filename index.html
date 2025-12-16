@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>إنارة | خدمات رقمية للشركات</title>
+  <meta name="description" content="إنارة تقدم خدمات المواقع والتصميم والتسويق وإدارة المشاريع للشركات الصغيرة." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="#">
+        <span class="logo-mark" aria-hidden="true">
+          <img src="logo-enara.svg" alt="ENARA logo" class="logo-img">
+        </span>
+        <span>إنــارة</span>
+      </a>
+
+      <nav class="menu">
+        <a href="#services">الخدمات</a>
+        <a href="#how">شلون نشتغل</a>
+        <a href="#pros">للمحترفين</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a class="btn btn-ghost" href="#contact">اطلب خدمة</a>
+        <a class="btn btn-primary" href="https://wa.me/9640000000000" target="_blank" rel="noopener">واتساب</a>
+      </div>
+
+      <button class="burger" aria-label="فتح القائمة" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="mobile-menu container">
+      <a href="#services" onclick="toggleMenu()">الخدمات</a>
+      <a href="#how" onclick="toggleMenu()">شلون نشتغل</a>
+      <a href="#pros" onclick="toggleMenu()">للمحترفين</a>
+      <a href="#contact" onclick="toggleMenu()">تواصل</a>
+      <div class="mobile-cta">
+        <a class="btn btn-ghost" href="#contact" onclick="toggleMenu()">اطلب خدمة</a>
+        <a class="btn btn-primary" href="https://wa.me/9640000000000" target="_blank" rel="noopener">واتساب</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="badge">خدمات رقمية للشركات الصغيرة — بسرعة ووضوح</p>
+        <h1>إنارة تنفّذ لك الخدمة كاملة… من الفكرة إلى التسليم.</h1>
+        <p class="lead">
+          موقع؟ تصميم؟ تسويق؟ إدارة مشروع؟  
+          أنت تشرح احتياجك، وإحنا نسوي الباقي بشكل مرتب واحترافي.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">اطلب خدمة الآن</a>
+          <a class="btn btn-ghost" href="#services">شوف الخدمات</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>سريع</strong>
+            <span>تنفيذ واضح بوقت محدد</span>
+          </div>
+          <div class="stat">
+            <strong>احترافي</strong>
+            <span>شغل مرتب + تجربة أنيقة</span>
+          </div>
+          <div class="stat">
+            <strong>مريح</strong>
+            <span>بدون دوخة ولا لخبطة</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="card">
+          <h2>Full Package</h2>
+          <p class="muted">اطلب باكج كامل وخلي شغلك علينا.</p>
+
+          <ul class="checklist">
+            <li>نسمع احتياجك ونرتب لك الخطة</li>
+            <li>ننفّذ الشغل خطوة بخطوة</li>
+            <li>متابعة وتحديثات أثناء التنفيذ</li>
+            <li>تسليم نهائي مرتب</li>
+          </ul>
+
+          <div class="card-actions">
+            <a class="btn btn-primary" href="#contact">ابدأ الآن</a>
+            <a class="btn btn-ghost" href="mailto:ahmedalialmsary@gmail.com?subject=طلب%20خدمة%20-%20إنارة">راسلنا</a>
+          </div>
+
+          <p class="tiny">* حالياً نبدأ بالمواقع التعريفية + تصميم الهوية + التسويق الأساسي.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Services -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>الخدمات</h2>
+        <p class="muted">اضغط على أي خدمة حتى تشوف تفاصيلها.</p>
+      </div>
+
+      <div class="grid cards">
+        <article class="service" onclick="openService('website')">
+          <h3>موقع تعريفي</h3>
+          <p class="muted">Landing Page أو موقع بسيط يشرح شغلك ويجيب طلبات.</p>
+          <span class="tag">اضغط للتفاصيل</span>
+        </article>
+
+        <article class="service" onclick="openService('design')">
+          <h3>تصميم وهوية</h3>
+          <p class="muted">لوجو + ألوان + ستايل بسيط يوحد شكل شركتك.</p>
+          <span class="tag">اضغط للتفاصيل</span>
+        </article>
+
+        <article class="service" onclick="openService('marketing')">
+          <h3>تسويق ومحتوى</h3>
+          <p class="muted">بوستات + خطة بسيطة + تحسين ظهورك للزبائن.</p>
+          <span class="tag">اضغط للتفاصيل</span>
+        </article>
+
+        <article class="service" onclick="openService('management')">
+          <h3>إدارة مشروع</h3>
+          <p class="muted">نرتّب المهام، نتابع، ونضمن التسليم بشكل مرتب.</p>
+          <span class="tag">اضغط للتفاصيل</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="section alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>شلون نشتغل</h2>
+        <p class="muted">طريقة واضحة حتى كلشي يمشي بسلاسة.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>تفاصيل الطلب</h3>
+          <p class="muted">تكتب شنو تحتاج + ميزانية تقريبية + وقت مناسب.</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>تخطيط سريع</h3>
+          <p class="muted">نرتّب لك خطة تنفيذ ونوضح شنو راح تستلم.</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>تنفيذ ومتابعة</h3>
+          <p class="muted">ننفّذ الشغل مع تحديثات مستمرة أثناء العمل.</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h3>تسليم نهائي</h3>
+          <p class="muted">تستلم شغلك مرتب وجاهز للاستخدام.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- For professionals -->
+  <section id="pros" class="section">
+    <div class="container pro-grid">
+      <div>
+        <h2>للمحترفين</h2>
+        <p class="muted">
+          إذا أنت مبرمج/مصمم/مسوق وتريد تتعاون ويانا، تقدر تراسلنا.
+          نحب الناس اللي شغلهم نظيف وملتزمين بالوقت.
+        </p>
+
+        <ul class="checklist">
+          <li>تعاون طويل الأمد</li>
+          <li>تنظيم وتوزيع مهام واضح</li>
+          <li>شغل محترم ومرتب</li>
+        </ul>
+
+        <a class="btn btn-ghost" href="mailto:ahmedalialmsary@gmail.com?subject=انضمام%20كمحترف%20-%20إنارة">تواصل للانضمام</a>
+      </div>
+
+      <div class="quote">
+        <p>“نركز على جودة الشغل والنتيجة، مو بس الكلام.”</p>
+        <span>— إنارة</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container contact-grid">
+      <div>
+        <h2>تواصل ويانا</h2>
+        <p class="muted">املأ المعلومات، وراح نرجعلك بأسرع وقت.</p>
+
+        <div class="contact-cards">
+          <a class="contact-card" href="https://wa.me/9640000000000" target="_blank" rel="noopener">
+            <strong>واتساب</strong>
+            <span class="muted">رد سريع</span>
+          </a>
+          <a class="contact-card" href="mailto:ahmedalialmsary@gmail.com">
+            <strong>إيميل</strong>
+            <span class="muted">للملفات والتفاصيل</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Simple form (mailto) -->
+      <form class="form" action="mailto:ahmedalialmsary@gmail.com" method="post" enctype="text/plain">
+        <label>اسمك / اسم الشركة
+          <input name="name" type="text" placeholder="مثال: متجر الورد" required />
+        </label>
+
+        <label>شنو تحتاج؟
+          <select name="service" id="serviceSelect" required>
+            <option value="">اختر خدمة</option>
+            <option>موقع تعريفي</option>
+            <option>تصميم وهوية</option>
+            <option>تسويق ومحتوى</option>
+            <option>إدارة مشروع</option>
+            <option>Full Package</option>
+          </select>
+        </label>
+
+        <label>وصف مختصر
+          <textarea name="details" rows="5" placeholder="اكتب تفاصيل مختصرة عن شغلك والمطلوب" required></textarea>
+        </label>
+
+        <label>ميزانية تقريبية
+          <input name="budget" type="text" placeholder="مثال: 300$ - 600$" />
+        </label>
+
+        <label>رقم للتواصل
+          <input name="phone" type="text" placeholder="+964..." />
+        </label>
+
+        <button class="btn btn-primary" type="submit">إرسال الطلب</button>
+        <p class="tiny muted">        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container foot">
+      <div class="foot-left">
+        <span class="logo-mark" aria-hidden="true">
+          <img src="logo-enara.svg" alt="ENARA logo" class="logo-img">
+        </span>
+        <span>إنارة</span>
+      </div>
+      <div class="foot-right">
+        <span class="muted">© <span id="year"></span> ENARA. كل الحقوق محفوظة.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Service Modal -->
+  <div id="serviceModal" class="modal" onclick="closeOnBackdrop(event)">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close" aria-label="إغلاق" onclick="closeService()">×</button>
+      <h2 id="modalTitle"></h2>
+      <p id="modalDescription" class="muted"></p>
+      <ul id="modalList" class="modal-list"></ul>
+
+      <div class="modal-actions">
+        <a class="btn btn-primary" href="#contact" onclick="closeService()">اطلب هذه الخدمة</a>
+        <button class="btn btn-ghost" type="button" onclick="closeService()">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleMenu(){
+      const el = document.getElementById("mobileMenu");
+      el.classList.toggle("open");
+    }
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const services = {
+      website: {
+        title: "موقع تعريفي",
+        selectValue: "موقع تعريفي",
+        desc: "ننفّذ لك موقع تعريفي مرتب يشرح شغلك ويخلي الزبون يتواصل وياك بسهولة.",
+        list: [
+          "تصميم متجاوب (موبايل + كمبيوتر)",
+          "صفحة واحدة أو أكثر حسب الحاجة",
+          "زر واتساب + تواصل مباشر",
+          "تحسين بسيط للسرعة والظهور",
+          "تسليم ملفات جاهزة + إرشادات"
+        ]
+      },
+      design: {
+        title: "تصميم وهوية",
+        selectValue: "تصميم وهوية",
+        desc: "نخلي شركتك تطلع بهوية واضحة وألوان موحدة وشكل احترافي.",
+        list: [
+          "تصميم لوجو بسيط ومرتب",
+          "اختيار ألوان وهوية (Brand Style)",
+          "تصاميم سوشيال (قوالب بوستات)",
+          "تسليم ملفات PNG + SVG حسب الحاجة"
+        ]
+      },
+      marketing: {
+        title: "تسويق ومحتوى",
+        selectValue: "تسويق ومحتوى",
+        desc: "نساعدك توصل للزبائن بخطة محتوى بسيطة + تنفيذ مرتب.",
+        list: [
+          "خطة محتوى قصيرة المدى",
+          "تصاميم بوستات + نصوص جاهزة",
+          "تحسين ظهور الصفحة (أساسيات)",
+          "توجيه عملي شنو تنشر وشنو تتجنب"
+        ]
+      },
+      management: {
+        title: "إدارة مشروع",
+        selectValue: "إدارة مشروع",
+        desc: "نرتّب الشغل خطوة بخطوة حتى ما يصير تشتت أو لخبطة.",
+        list: [
+          "تحديد متطلبات واضحة",
+          "تقسيم مهام وجدولة",
+          "متابعة تنفيذ وتحديثات",
+          "تسليم نهائي مرتب"
+        ]
+      }
+    };
+
+    function openService(key) {
+      const modal = document.getElementById("serviceModal");
+      document.getElementById("modalTitle").innerText = services[key].title;
+      document.getElementById("modalDescription").innerText = services[key].desc;
+
+      const list = document.getElementById("modalList");
+      list.innerHTML = "";
+      services[key].list.forEach(item => {
+        const li = document.createElement("li");
+        li.innerText = item;
+        list.appendChild(li);
+      });
+
+      // يختار الخدمة تلقائياً بالفورم
+      const sel = document.getElementById("serviceSelect");
+      if (sel) sel.value = services[key].selectValue;
+
+      modal.style.display = "flex";
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeService() {
+      document.getElementById("serviceModal").style.display = "none";
+      document.body.style.overflow = "";
+    }
+
+    function closeOnBackdrop(e){
+      if(e.target.id === "serviceModal") closeService();
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if(e.key === "Escape") closeService();
+    });
+  </script>
+</body>
+</html>
